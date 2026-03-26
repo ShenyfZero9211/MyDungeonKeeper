@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dungeon Keeper Digging Prototype</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-dungeon text-white overflow-hidden">
+    <div id="app">
+        <header class="ui-header glass">
+            <h1>Dungeon Keeper <span class="text-accent">Digging</span></h1>
+            <div class="stats">
+                <span id="job-count">Tasks: 0</span>
+                <span id="imp-status">Imps: 5</span>
+            </div>
+            <p class="hint">Click/Drag to mark wall for digging | Click Imp to slap!</p>
+        </header>
+        
+        <div id="canvas-container">
+            <canvas id="game-canvas"></canvas>
+        </div>
+
+        <div id="imp-overlay"></div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
