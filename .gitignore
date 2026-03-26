@@ -1,6 +1,11 @@
-node_modules/
-dist/
+# Godot 4 specific
+.godot/
+*.translation
+
+# OS specific
 .DS_Store
-*.local
-.vscode/
-.gemini/
+Thumbs.db
+
+# Misc
+*.tmp
+*.log
